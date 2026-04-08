@@ -1,0 +1,6 @@
+observer_id: int64
+location: object
+polling_station_id: object
+vote_time: object
+wait_time: int64
+issue_reported: object
